@@ -23,7 +23,7 @@
     "@tsparticles/react": "^3.0.0",
     "@tsparticles/slim": "^3.4.0",
     "autonumeric": "^4.10.5",
-    "axios": "^1.7.2",
+    "axios": "^1.22.0",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
     "firebase": "^10.12.2",
